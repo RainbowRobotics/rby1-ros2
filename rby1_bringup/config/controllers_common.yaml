@@ -165,9 +165,11 @@ right_arm_impedance_controller:
     mode: impedance
     command_timeout: 0.5
     # Commanded joint stiffness [N*m/rad]; the robot realizes 1.3-1.45x (1.06x wrist roll).
-    stiffness: [900.0, 900.0, 900.0, 500.0, 500.0, 500.0, 1000.0]
+    # arm_6 values are in real N*m for a core with the corrected arm_6 torque constant (0.0414 N*m/A);
+    # they equal the former 1000 / 8 on a core that still uses 0.0837.
+    stiffness: [900.0, 900.0, 900.0, 500.0, 500.0, 500.0, 495.0]
     damping_ratio: 1.0
-    torque_limit: [70.0, 70.0, 70.0, 40.0, 10.0, 10.0, 8.0]
+    torque_limit: [70.0, 70.0, 70.0, 40.0, 10.0, 10.0, 4.0]
 
 left_arm_impedance_controller:
   ros__parameters:
@@ -182,9 +184,11 @@ left_arm_impedance_controller:
     mode: impedance
     command_timeout: 0.5
     # Commanded joint stiffness [N*m/rad]; the robot realizes 1.3-1.45x (1.06x wrist roll).
-    stiffness: [900.0, 900.0, 900.0, 500.0, 500.0, 500.0, 1000.0]
+    # arm_6 values are in real N*m for a core with the corrected arm_6 torque constant (0.0414 N*m/A);
+    # they equal the former 1000 / 8 on a core that still uses 0.0837.
+    stiffness: [900.0, 900.0, 900.0, 500.0, 500.0, 500.0, 495.0]
     damping_ratio: 1.0
-    torque_limit: [70.0, 70.0, 70.0, 40.0, 10.0, 10.0, 8.0]
+    torque_limit: [70.0, 70.0, 70.0, 40.0, 10.0, 10.0, 4.0]
 
 right_arm_gravity_compensation_controller:
   ros__parameters:

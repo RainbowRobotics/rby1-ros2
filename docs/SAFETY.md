@@ -33,5 +33,5 @@ The robot manager refuses power or servo off while a command is executing (unles
 - The upper body has structural resonances (torso 2.5-2.75 Hz, upper body 9-11 Hz): avoid
   oscillating targets near these frequencies. A torso impedance *step* oscillated at about 16 Hz and
   faulted; use smooth references for the torso.
-- Joint torque limits seen as driver saturation: shoulder 136.5 N·m, elbow 78 N·m, wrist roll >= 44 N·m
+- Joint torque limits seen as driver saturation: shoulder 136.5 N·m, elbow 78 N·m, arm_6 >= 22 N·m (44 N·m in the reported torque of a core that still uses the old arm_6 torque constant 0.0837 N·m/A)
   (the URDF effort limits are lower and are not the saturation).

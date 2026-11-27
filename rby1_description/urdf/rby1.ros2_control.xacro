@@ -272,14 +272,14 @@
 
         <xacro:rby1_task_space_gpio component="right_arm" kind="cartesian_impedance" targets="${['base:ee_right']}">
           <parameters>
-            <param name="joint_stiffness">80,80,80,80,80,80,40</param>
-            <param name="joint_torque_limit">30,30,30,30,30,30,10</param>
+            <param name="joint_stiffness">80,80,80,80,80,80,20</param>
+            <param name="joint_torque_limit">30,30,30,30,30,30,5</param>
           </parameters>
         </xacro:rby1_task_space_gpio>
         <xacro:rby1_task_space_gpio component="left_arm" kind="cartesian_impedance" targets="${['base:ee_left']}">
           <parameters>
-            <param name="joint_stiffness">80,80,80,80,80,80,40</param>
-            <param name="joint_torque_limit">30,30,30,30,30,30,10</param>
+            <param name="joint_stiffness">80,80,80,80,80,80,20</param>
+            <param name="joint_torque_limit">30,30,30,30,30,30,5</param>
           </parameters>
         </xacro:rby1_task_space_gpio>
         <xacro:rby1_task_space_gpio component="body" kind="cartesian_impedance"
